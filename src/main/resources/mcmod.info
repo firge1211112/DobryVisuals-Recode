@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "dobryvisuals",
+    "name": "DobryVisuals Remaster",
+    "description": "Visual mod for Minecraft 1.12.2",
+    "version": "1.0.4",
+    "mcversion": "1.12.2",
+    "authorList": ["Dobry"],
+    "clientSideOnly": true
+  }
+]
